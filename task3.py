@@ -6,6 +6,7 @@ def main():
         if len(line) > maxLen:
             maxLen = len(line)
 
+    f.close()
     print("Max word len =", maxLen)
 
 
